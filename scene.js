@@ -749,10 +749,6 @@
     g.fillStyle = '#e5c28a';
     g.fillRect(130, 840, 44, 2);
 
-    g.fillStyle = '#f6f1e7';
-    g.font = 'bold 27px Arial';
-    g.fillText('Mahmoud Najmeh', 192, 851);
-
     card.toBlob(blob => {
       button.disabled = false;
 
