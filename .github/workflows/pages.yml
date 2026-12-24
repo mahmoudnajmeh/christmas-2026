@@ -18,24 +18,31 @@ concurrency:
 jobs:
   deploy:
     runs-on: ubuntu-latest
+
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
+
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+
       - name: Validate JavaScript
         run: node --check scene.js
+
       - name: Configure Pages
         uses: actions/configure-pages@v5
+
       - name: Prepare site
         run: |
           mkdir -p _site
-          cp index.html style.css scene.js .nojekyll _site/
+          cp index.html style.css scene.js preview.png .nojekyll _site/
+
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
           path: _site
+
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
