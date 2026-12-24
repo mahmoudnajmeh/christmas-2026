@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    >
+    <meta name="theme-color" content="#070e19">
+    <meta
+      name="description"
+      content="A Christmas in Light — a generative, interactive holiday experience by Mahmoud Najmeh."
+    >
+    <title>A Christmas in Light · Mahmoud Najmeh</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+    <main id="experience">
+      <canvas
+        id="scene"
+        aria-label="Interactive three-dimensional Christmas tree formed from thousands of illuminated particles, with falling snow"
+      ></canvas>
+
+      <div class="vignette" aria-hidden="true"></div>
+
+      <header>
+        <div class="brand">
+          <span class="mark">✳</span>
+          <span>CHRISTMAS IN LIGHT</span>
+        </div>
+
+        <div class="date">DECEMBER 2026</div>
+      </header>
+
+      <section class="greeting">
+        <div class="eyebrow">
+          <span class="glow-dot"></span>
+          A DIGITAL CHRISTMAS EXPERIENCE
+        </div>
+
+        <h1>Let there<br>be <em>light.</em></h1>
+
+        <p class="wish">Merry Christmas</p>
+        <p class="message">
+          May the season bring you warmth, wonder, and a brighter year ahead.
+        </p>
+
+        <div class="signature">
+          <span class="signature-line"></span>
+          <div>
+            <strong>Mahmoud Najmeh</strong>
+            <small>Data Engineer · Data Analyst · Software Developer</small>
+          </div>
+        </div>
+      </section>
+
+      <div class="scene-hint">
+        <span class="drag-icon">↔</span>
+        Drag to orbit
+        <span class="hint-divider"></span>
+        Scroll to zoom
+      </div>
+
+      <footer>
+        <div class="theme-control" aria-label="Choose a light palette">
+          <span class="control-label">LIGHT PALETTE</span>
+
+          <div class="swatches">
+            <button
+              class="swatch selected"
+              data-theme="emerald"
+              title="Emerald & gold"
+              aria-label="Emerald and gold"
+              aria-pressed="true"
+            >
+              <i></i>
+              <span>Evergreen</span>
+            </button>
+
+            <button
+              class="swatch"
+              data-theme="frost"
+              title="Ice & silver"
+              aria-label="Ice and silver"
+              aria-pressed="false"
+            >
+              <i></i>
+              <span>Frost</span>
+            </button>
+
+            <button
+              class="swatch"
+              data-theme="ruby"
+              title="Ruby & champagne"
+              aria-label="Ruby and champagne"
+              aria-pressed="false"
+            >
+              <i></i>
+              <span>Noël</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button
+            id="pause"
+            class="icon-button"
+            aria-label="Pause animation"
+            title="Pause animation"
+          >
+            <svg viewBox="0 0 24 24">
+              <path d="M9 5v14M15 5v14"/>
+            </svg>
+          </button>
+
+          <button
+            id="reset"
+            class="icon-button"
+            aria-label="Reset camera"
+            title="Reset camera"
+          >
+            <svg viewBox="0 0 24 24">
+              <path d="M3 12a9 9 0 1 1 3 6.7M3 12V5m0 7h7"/>
+            </svg>
+          </button>
+
+          <button
+            id="fullscreen"
+            class="icon-button"
+            aria-label="Enter fullscreen"
+            title="Fullscreen"
+          >
+            <svg viewBox="0 0 24 24">
+              <path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/>
+            </svg>
+          </button>
+
+          <button id="download" class="download">
+            <svg viewBox="0 0 24 24">
+              <path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/>
+            </svg>
+            <span>Save Christmas card</span>
+          </button>
+        </div>
+      </footer>
+
+      <div id="toast" role="status" aria-live="polite"></div>
+    </main>
+
+    <script src="scene.js"></script>
+  </body>
+</html>
